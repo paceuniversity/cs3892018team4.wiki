@@ -1,4 +1,4 @@
-# Yusan Weave
+# Chinese Club
 
 Team 
 •	Edwin, Tomer, Nick, Chris, Corey
