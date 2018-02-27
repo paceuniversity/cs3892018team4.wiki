@@ -1,53 +1,84 @@
 # Chinese Club
 
-Team 
-•	Edwin, Tomer, Nick, Chris, Corey
-•	Pictures, emails and roles
+## The Team 
+***
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th align="center">Role</th>
+<th align="center">Pace Email</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Edwin Muere</td>
+<td align="center">Product Owner & Team Leader (+dev)</td>
+<td align="center"><a href="mailto:em91797n@pace.edu">em91797n@pace.edu</a></td>
+</tr>
+<tr>
+<td>Tomer Alon</td>
+<td align="center">Scrum Master & Assistant Team Leader (+dev)</td>
+<td align="center"><a href="mailto:ta28815n@pace.edu">ta28815n@pace.edu</a></td>
+</tr>
+<tr>
+<td>Nicholas Austin</td>
+<td align="center">Development Team</td>
+<td align="center"><a href="mailto:na25279n@pace.edu">na25279n@pace.edu</a></td>
+</tr>
+<tr>
+<td>Corey Strickland</td>
+<td align="center">Development Team</td>
+<td align="center"><a href="mailto:cs40078n@pace.edu">cs40078n@pace.edu</a></td>
+</tr>
+<tr>
+<td>Christopher Thomas</td>
+<td align="center">Development Team</td>
+<td align="center"><a href="mailto:ct61632n@pace.edu">ct61632n@pace.edu</a></td>
+</tr>
+</tbody>
+</table>
 
-Short description of the app
-•	In good English (not technical)
-•	Do not use words such as design, textboxes, screens, pages etc
+***
 
-Idea Proposal
-•	Link
+## App Description
 
-Calendar
-•	Link to the calendar
 
-Product Backlog
-•	Link to the‘Product Backlog’
+## Idea Proposal
 
-Architecture & Design
-•	Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
-Content
-•	Link to the content (questionnaire, pictures, links etc…)
-•	This may be in GitHub issues and labelled as Content
-•	We need to have access to all the content in one click!
+## [Calendar](https://calendar.google.com/calendar/embed?src=ascf3f6adh7nn4n9tb4i3fd1dk%40group.calendar.google.com&ctz=America%2FNew_York)
 
-Sprint 1 / 2 / 3
-•	Sprint Planning / Goal
-•	Scrums
 
-o	Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-•	Demo & Retrospectives (the demo has a video)
-•	Code
+## Product Backlog
 
-o	Link to the code. Be sure that all team members contribute to the code.
-•	Testing
 
-o	Link to bug reports organized by sprint
+## Architecture & Design
 
-o	Testing report
 
-•	[Auditing
-o	Red/orange/green status
-o	Auditing report]
-Process description
+## Content
 
-•	Reflection on the process used during the project (to be done at the end of the semester)
-Communications
-•	Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
-Tools
-•	List of tools for the project organized by Project Management, Technical and Communications tools
-•	List all the tools
+
+### Sprint 1
+
+### Sprint 2
+
+### Sprint 3
+
+
+## Demo & Retrospectives
+
+## Code
+
+
+## Process Description
+
+## Communications
+* Slack
+* Facebook Messanger
+* Face-to-face meetings
+
+
+## Tools
+* GitHub
+* Android Studio
