@@ -44,7 +44,7 @@
 ## App Description
 
 
-## [Idea Proposal](https://docs.google.com/document/d/1qFBZXmXSgHF4GrXabgC-B6-3mZXGi7yzlsUGiEE1QL8/edit)
+## [Idea Proposal](https://docs.google.com/document/d/1qFBZXmXSgHF4GrXabgC-B6-3mZXGi7yzlsUGiEE1QL8/edit?usp=sharing)
 
 
 ## [Calendar](https://calendar.google.com/calendar/embed?src=ascf3f6adh7nn4n9tb4i3fd1dk%40group.calendar.google.com&ctz=America%2FNew_York)
