@@ -74,7 +74,7 @@
 ## Process Description
 
 ## Communications
-* Slack
+* [Slack](https://cs3892018.slack.com/messages/C9BH0PT2R/)
 * Facebook Messanger
 * Face-to-face meetings
 
