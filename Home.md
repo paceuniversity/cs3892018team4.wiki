@@ -13,12 +13,12 @@
 <tbody>
 <tr>
 <td>Edwin Muere</td>
-<td align="center">Product Owner & Team Leader (+dev)</td>
+<td align="center">Product Owner(+dev)</td>
 <td align="center"><a href="mailto:em91797n@pace.edu">em91797n@pace.edu</a></td>
 </tr>
 <tr>
 <td>Tomer Alon</td>
-<td align="center">Scrum Master & Assistant Team Leader (+dev)</td>
+<td align="center">Scrum Master(+dev)</td>
 <td align="center"><a href="mailto:ta28815n@pace.edu">ta28815n@pace.edu</a></td>
 </tr>
 <tr>
