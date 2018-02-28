@@ -55,16 +55,16 @@ Chinese Club is a graphic novel app which lets the user interact with multiple c
 
 
 ## Architecture & Design
-* [Chinese Club - Script](https://docs.google.com/document/d/1Jq5cqBBUwbiLhr0EgEODkyO39imSsOeeRqRP8erKtmE/edit?usp=sharing)
+* 
 
 ## Content
+[Chinese Club - Script](https://docs.google.com/document/d/1Jq5cqBBUwbiLhr0EgEODkyO39imSsOeeRqRP8erKtmE/edit?usp=sharing)
 
+## Sprint 1
 
-### Sprint 1
+## Sprint 2
 
-### Sprint 2
-
-### Sprint 3
+## Sprint 3
 
 
 ## Demo & Retrospectives
