@@ -13,12 +13,12 @@
 <tbody>
 <tr>
 <td>Edwin Muere</td>
-<td align="center">Product Owner(+dev)</td>
+<td align="center">Product Owner (+dev)</td>
 <td align="center"><a href="mailto:em91797n@pace.edu">em91797n@pace.edu</a></td>
 </tr>
 <tr>
 <td>Tomer Alon</td>
-<td align="center">Scrum Master(+dev)</td>
+<td align="center">Scrum Master (+dev)</td>
 <td align="center"><a href="mailto:ta28815n@pace.edu">ta28815n@pace.edu</a></td>
 </tr>
 <tr>
@@ -42,7 +42,7 @@
 ***
 
 ## App Description
-Chinese Club is a graphic novel app which lets the user interact with multiple characters: two Chinese girls and one Chinese guy. The user will learn about each character through dialogue, in which the user will be presented with various choices that would affect the outcome of the conversations, and the overall plot. Each interaction would feel different than the other; every character is unique with his/her own personality and traits. For example, one girl is traditional, while the other girl is nontraditional, and the guy is an athlete who adores sports. By interacting with the other characters, the user will learn about Chinese culture in an entertaining and immersing way.
+Chinese Club is a graphic novel app which lets the user interact with multiple characters: two Chinese girls and one Chinese guy. The user will learn about each character through dialogue, in which the user will be presented with various choices that would affect the outcome of the conversations, and the overall plot. Each interaction would feel different than the other; every character is unique with his/her own personality and traits. For example, one girl is traditional, while the other girl is nontraditional, and the guy is an athlete who adores sports. By interacting with the other characters, the user will learn about Chinese culture in an entertaining and immersive way.
 
 
 ## [Idea Proposal](https://docs.google.com/document/d/1qFBZXmXSgHF4GrXabgC-B6-3mZXGi7yzlsUGiEE1QL8/edit?usp=sharing)
