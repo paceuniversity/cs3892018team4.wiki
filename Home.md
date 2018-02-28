@@ -12,14 +12,14 @@
 </thead>
 <tbody>
 <tr>
-<td>Edwin Muere</td>
-<td align="center">Product Owner (+dev)</td>
-<td align="center"><a href="mailto:em91797n@pace.edu">em91797n@pace.edu</a></td>
+<td>Tomer Alon</td>
+<td align="center">Scrum Master & Team Leader (+dev)</td>
+<td align="center"><a href="mailto:ta28815n@pace.edu">ta28815n@pace.edu</a></td>
 </tr>
 <tr>
-<td>Tomer Alon</td>
-<td align="center">Scrum Master (+dev)</td>
-<td align="center"><a href="mailto:ta28815n@pace.edu">ta28815n@pace.edu</a></td>
+<td>Edwin Muere</td>
+<td align="center">Product Owner & Assistant Team Leader (+dev)</td>
+<td align="center"><a href="mailto:em91797n@pace.edu">em91797n@pace.edu</a></td>
 </tr>
 <tr>
 <td>Nicholas Austin</td>
@@ -44,14 +44,14 @@
 ## App Description
 Chinese Club is a graphic novel app which lets the user interact with multiple characters: two Chinese girls and one Chinese guy. The user will learn about each character through dialogue, in which the user will be presented with various choices that would affect the outcome of the conversations, and the overall plot. Each interaction would feel different than the other; every character is unique with his/her own personality and traits. For example, one girl is traditional, while the other girl is nontraditional, and the guy is an athlete who adores sports. By interacting with the other characters, the user will learn about Chinese culture in an entertaining and immersive way.
 
-
-## [Idea Proposal](https://docs.google.com/document/d/1qFBZXmXSgHF4GrXabgC-B6-3mZXGi7yzlsUGiEE1QL8/edit?usp=sharing)
+## [Idea Proposal V1.0](https://docs.google.com/document/d/1QlaRtzg3YNoC6_YxIuOjnisoGWNIe0lWZiQ3T1GRyx0/edit?usp=sharing)
+## [Idea Proposal V2.0](https://docs.google.com/document/d/1qFBZXmXSgHF4GrXabgC-B6-3mZXGi7yzlsUGiEE1QL8/edit?usp=sharing)
 
 
 ## [Calendar](https://calendar.google.com/calendar/embed?src=ascf3f6adh7nn4n9tb4i3fd1dk%40group.calendar.google.com&ctz=America%2FNew_York)
 
 
-## Product Backlog
+## [Product Backlog](https://docs.google.com/spreadsheets/d/1iLY3-mex8ZaGoW4iOXPrn5BDUemj9EeMoeRAZRwjklU/edit?usp=sharing)
 
 
 ## Architecture & Design
