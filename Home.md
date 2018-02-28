@@ -55,7 +55,7 @@ Chinese Club is a graphic novel app which lets the user interact with multiple c
 
 
 ## Architecture & Design
-* [Chinese Club- Script](https://docs.google.com/document/d/1Jq5cqBBUwbiLhr0EgEODkyO39imSsOeeRqRP8erKtmE/edit?usp=sharing)
+* [Chinese Club - Script](https://docs.google.com/document/d/1Jq5cqBBUwbiLhr0EgEODkyO39imSsOeeRqRP8erKtmE/edit?usp=sharing)
 
 ## Content
 
@@ -75,22 +75,14 @@ Chinese Club is a graphic novel app which lets the user interact with multiple c
 ## Process Description
 
 ## Communications
-<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Slack_Icon.png" width="50">
+[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Slack_Icon.png" width="50">](https://cs3892018.slack.com/messages/C9BH0PT2R/)
 
-* [Slack](https://cs3892018.slack.com/messages/C9BH0PT2R/)
+[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Facebook_Messenger_logo.png" width="50"> ](https://www.messenger.com/)
 
-<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Facebook_Messenger_logo.png" width="50"> 
-
-* Facebook Messanger
-
-* Face-to-face meetings
+Face-to-face meetings
 
 
 ## Tools
-* GitHub
+[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/GitHub_Logo.png" width="55"> ](https://github.com/)
 
-<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/GitHub_Logo.png" width="55"> 
-
-* Android Studio
-
-<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Android_Studio_icon.svg.png" width="50"> 
+[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Android_Studio_icon.svg.png" width="50"> ](https://developer.android.com/studio/index.html)
