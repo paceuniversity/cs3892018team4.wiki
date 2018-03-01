@@ -12,27 +12,27 @@
 </thead>
 <tbody>
 <tr>
-<td>Tomer Alon</td>
+<td align= "center">Tomer Alon</td>
 <td align="center">Scrum Master & Team Leader (+dev)</td>
 <td align="center"><a href="mailto:ta28815n@pace.edu">ta28815n@pace.edu</a></td>
 </tr>
 <tr>
-<td>Edwin Muere</td>
-<td align="center">Product Owner & Assistant Team Leader (+dev)</td>
+<td align= "center">Edwin Muere</td>
+<td align="center">Product Owner & Asst. Team Leader (+dev)</td>
 <td align="center"><a href="mailto:em91797n@pace.edu">em91797n@pace.edu</a></td>
 </tr>
 <tr>
-<td>Nicholas Austin</td>
+<td align= "center">Nicholas Austin</td>
 <td align="center">Development Team</td>
 <td align="center"><a href="mailto:na25279n@pace.edu">na25279n@pace.edu</a></td>
 </tr>
 <tr>
-<td>Corey Strickland</td>
+<td align= "center">Corey Strickland</td>
 <td align="center">Development Team</td>
 <td align="center"><a href="mailto:cs40078n@pace.edu">cs40078n@pace.edu</a></td>
 </tr>
 <tr>
-<td>Christopher Thomas</td>
+<td align= "center">Christopher Thomas</td>
 <td align="center">Development Team</td>
 <td align="center"><a href="mailto:ct61632n@pace.edu">ct61632n@pace.edu</a></td>
 </tr>
