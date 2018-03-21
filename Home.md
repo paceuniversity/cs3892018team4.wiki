@@ -62,6 +62,8 @@ Chinese Club is a graphic novel app which lets the user interact with multiple c
 
 [Requirements Validation for Team 4 (Chinese Club) by Team 6 (The People Map)](https://github.com/paceuniversity/cs3892018team4/issues/1)
 
+[Requirements feedback by Dr. Scharff](https://github.com/paceuniversity/cs3892018team4/issues/2)
+
 
 ## Architecture & Design
 
