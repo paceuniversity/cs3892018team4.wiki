@@ -44,18 +44,23 @@
 ## App Description
 Chinese Club is a graphic novel app which lets the user interact with multiple characters: two Chinese girls and one Chinese guy. The user will learn about each character through dialogue, in which the user will be presented with various choices that would affect the outcome of the conversations, and the overall plot. Each interaction would feel different than the other; every character is unique with his/her own personality and traits. For example, one girl is traditional, while the other girl is nontraditional, and the guy is an athlete who adores sports. By interacting with the other characters, the user will learn about Chinese culture in an entertaining and immersive way.
 
-## [Idea Proposal V1.0](https://docs.google.com/document/d/1QlaRtzg3YNoC6_YxIuOjnisoGWNIe0lWZiQ3T1GRyx0/edit?usp=sharing)
-## [Idea Proposal V2.0](https://docs.google.com/document/d/1qFBZXmXSgHF4GrXabgC-B6-3mZXGi7yzlsUGiEE1QL8/edit?usp=sharing)
+## Idea Proposals
+[Idea Proposal V1.0](https://docs.google.com/document/d/1QlaRtzg3YNoC6_YxIuOjnisoGWNIe0lWZiQ3T1GRyx0/edit?usp=sharing)
+
+[Idea Proposal V2.0](https://docs.google.com/document/d/1qFBZXmXSgHF4GrXabgC-B6-3mZXGi7yzlsUGiEE1QL8/edit?usp=sharing)
+
+## Calendar
+[CS389 Spring 2018 Calendar](https://calendar.google.com/calendar/embed?src=ascf3f6adh7nn4n9tb4i3fd1dk%40group.calendar.google.com&ctz=America%2FNew_York)
 
 
-## [Calendar](https://calendar.google.com/calendar/embed?src=ascf3f6adh7nn4n9tb4i3fd1dk%40group.calendar.google.com&ctz=America%2FNew_York)
-
-
-## [Product Backlog](https://docs.google.com/spreadsheets/d/1iLY3-mex8ZaGoW4iOXPrn5BDUemj9EeMoeRAZRwjklU/edit?usp=sharing)
+## Requirements
+[Product Backlog](https://docs.google.com/spreadsheets/d/1iLY3-mex8ZaGoW4iOXPrn5BDUemj9EeMoeRAZRwjklU/edit?usp=sharing)
 
 [Requirements Discovery](https://docs.google.com/document/d/1vwIz8pWyNjWk0ijJnGohspne5SKAdFCHfpVRgb2rLsk/edit?usp=sharing)
 
-[Requirements Validation](https://docs.google.com/document/d/1EoIVpBtE1BsBqvXcT3Pe4qDK5_VpsnL8IfYqaq9bgaU/edit?usp=sharing)
+[Requirements Validation for Team 1 (Steepr App)](https://docs.google.com/document/d/1EoIVpBtE1BsBqvXcT3Pe4qDK5_VpsnL8IfYqaq9bgaU/edit?usp=sharing)
+
+[Requirements Validation for Team 4 (Chinese Club) by Team 6 (The People Map)](https://github.com/paceuniversity/cs3892018team4/issues/1)
 
 
 ## Architecture & Design
