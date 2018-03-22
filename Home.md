@@ -73,6 +73,8 @@ Chinese Club is a graphic novel app which lets the user interact with multiple c
 
 ## Sprint 1
 
+[Sprint 1 Goal](https://docs.google.com/spreadsheets/d/1iLY3-mex8ZaGoW4iOXPrn5BDUemj9EeMoeRAZRwjklU/edit#gid=961048402)
+
 ## Sprint 2
 
 ## Sprint 3
