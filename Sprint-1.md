@@ -1,4 +1,4 @@
-## Sprint 1
+## Documents
 
 [Sprint 1 Goal](https://docs.google.com/spreadsheets/d/1iLY3-mex8ZaGoW4iOXPrn5BDUemj9EeMoeRAZRwjklU/edit#gid=961048402)
 
