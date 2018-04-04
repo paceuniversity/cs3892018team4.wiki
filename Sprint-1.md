@@ -7,3 +7,7 @@
 [Scrum 3.28.18](https://docs.google.com/document/d/1ZyDvlrrLx-6iwsdCf9z6qLW4rJJymIPt65mqy4Ix-hE/edit?usp=sharing)
 
 [Scrum 4.2.18](https://docs.google.com/document/d/1wiw41JV647KBq6mHTgYt4fW24jsdCyFo1xOkqzQBNC0/edit?usp=sharing)
+
+### [Demo & Retrospective (text)](https://docs.google.com/document/d/1pobZ7tC7zgj4bH8hv_MjdE5jHUg6RQp2BUHOKtMgT-w/edit?usp=sharing)
+
+### [Demo & Retrospective (presentation)](https://docs.google.com/presentation/d/18nNDTjldebDPFGey3-IreM73QdDbSZpMZmVIn86y8vE/edit?usp=sharing)
