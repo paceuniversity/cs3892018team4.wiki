@@ -11,3 +11,5 @@
 ### [Demo & Retrospective (text)](https://docs.google.com/document/d/1pobZ7tC7zgj4bH8hv_MjdE5jHUg6RQp2BUHOKtMgT-w/edit?usp=sharing)
 
 ### [Demo & Retrospective (presentation)](https://docs.google.com/presentation/d/18nNDTjldebDPFGey3-IreM73QdDbSZpMZmVIn86y8vE/edit?usp=sharing)
+
+[APK v1.0 download](https://www.dropbox.com/s/h9tvc8slmri3rsj/ChineseClub-1.0-release.apk?dl=0)
