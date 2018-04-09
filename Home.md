@@ -87,6 +87,9 @@ Chinese Club is a graphic novel app which lets the user interact with multiple c
 
 ## Process Description
 
+## Evaluation
+[Team 4 Project Rubric](https://docs.google.com/spreadsheets/d/1iAq9iMexAyVuz_e50_ZQoTAA8vZ33Cfv3TGeBirfaUM/edit?usp=sharing)
+
 ## Communications
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Slack_Icon.png" width="50">](https://cs3892018.slack.com/messages/C9BH0PT2R/)
 
