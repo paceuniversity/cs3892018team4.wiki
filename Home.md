@@ -103,4 +103,8 @@ Face-to-face meetings
 
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/logo%20base.png" width="50"> ](https://www.renpy.org/)
 
+[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Adobe_Photoshop_CS6_icon.svg.png" width="50"> ](https://www.adobe.com/products/photoshop.html?promoid=PC1PQQ5T&mv=other)
+
+[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Adobe_Illustrator_Icon_(CS6).svg.png" width="50"> ](https://www.adobe.com/products/illustrator.html?promoid=PGRQQLFS&mv=other)
+
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Android_Studio_icon.svg.png" width="50"> ](https://developer.android.com/studio/index.html)
