@@ -99,6 +99,7 @@ Face-to-face meetings
 
 
 ## Tools
+
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/GitHub_Logo.png" width="55"> ](https://github.com/)
 
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/logo%20base.png" width="50"> ](https://www.renpy.org/)
