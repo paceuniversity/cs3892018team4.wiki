@@ -91,7 +91,7 @@ Chinese Club is a graphic novel app which lets the user interact with multiple c
 [Team 4 Project Rubric](https://docs.google.com/spreadsheets/d/1iAq9iMexAyVuz_e50_ZQoTAA8vZ33Cfv3TGeBirfaUM/edit?usp=sharing)
 
 ## Communications
-[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Slack_Icon.png" width="50">](https://cs3892018.slack.com/messages/C9BH0PT2R/)
+[<img align="left" src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Slack_Icon.png" width="50">](https://cs3892018.slack.com/messages/C9BH0PT2R/)
 
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Facebook_Messenger_logo.png" width="50"> ](https://www.messenger.com/)
 
@@ -100,11 +100,11 @@ Face-to-face meetings
 
 ## Tools
 
-[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/GitHub_Logo.png" width="55"> ](https://github.com/)
+[<img align="left" src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/GitHub_Logo.png" width="55"> ](https://github.com/)
 
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/logo%20base.png" width="50"> ](https://www.renpy.org/)
 
-[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Adobe_Photoshop_CS6_icon.svg.png" width="50"> ](https://www.adobe.com/products/photoshop.html?promoid=PC1PQQ5T&mv=other)
+[<img align="left" src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Adobe_Photoshop_CS6_icon.svg.png" width="50"> ](https://www.adobe.com/products/photoshop.html?promoid=PC1PQQ5T&mv=other)
 
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Adobe_Illustrator_Icon_(CS6).svg.png" width="50"> ](https://www.adobe.com/products/illustrator.html?promoid=PGRQQLFS&mv=other)
 
