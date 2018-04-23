@@ -71,7 +71,6 @@ Chinese Club is a graphic novel app which lets the user interact with multiple c
 
 
 ## Content
-[Chinese Club - Script](https://docs.google.com/document/d/1Jq5cqBBUwbiLhr0EgEODkyO39imSsOeeRqRP8erKtmE/edit?usp=sharing)
 
 ## <a href="https://github.com/paceuniversity/cs3892018team4/wiki/Sprint-1">Sprint 1</a>
 
