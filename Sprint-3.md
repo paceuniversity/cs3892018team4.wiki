@@ -1,3 +1,5 @@
 ## Documents
 
 [Sprint 3 Goal](https://docs.google.com/spreadsheets/d/1iLY3-mex8ZaGoW4iOXPrn5BDUemj9EeMoeRAZRwjklU/edit#gid=1171811253)
+
+[Scrum 4.23.18](https://docs.google.com/document/d/1kTC5zp8IeG0mAlvQiSnq-tw_eBLSaJCE_PfNT_5SgWY/edit?usp=sharing)
