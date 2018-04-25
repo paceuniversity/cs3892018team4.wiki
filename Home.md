@@ -41,7 +41,7 @@
 </tbody>
 </table>
 
-[<img src = "https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/IMG_8783.jpg" width = "96%">](https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/IMG_8792.jpg)
+[<img src = "https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/IMG_8783.jpg" width = "97%">](https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/IMG_8792.jpg)
 
 ***
 
