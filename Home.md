@@ -41,6 +41,8 @@
 </tbody>
 </table>
 
+[<img src = "https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/IMG_8783.jpg" width = "69%">](https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/IMG_8792.jpg)
+
 ***
 
 ## App Description
