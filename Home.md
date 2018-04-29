@@ -46,7 +46,7 @@
 ***
 
 ## App Description
-Chinese Club is a graphic novel app which lets the user interact with multiple characters: two Chinese girls and one Chinese guy. The user will learn about each character through dialogue, in which the user will be presented with various choices that would affect the outcome of the conversations, and the overall plot. Each interaction would feel different than the other; every character is unique with his/her own personality and traits. For example, one girl is traditional, while the other girl is nontraditional, and the guy is an athlete who adores sports. By interacting with the other characters, the user will learn about Chinese culture in an entertaining and immersive way.
+Welcome to Chinese Club! Immerse yourself in this engaging graphic novel app which lets the you interact with multiple characters and affect the story. You will learn about each character through meaningful, some playful, or very serious conversations, in which you will be presented with various choices that would affect the outcome of these conversations, and the overall plot. Each interaction would feel different than the other; every character is unique with his/her own personality and traits. With a modern selection of soundtracks, as well as carefully-crafted character designs and the implementation of stylized background environments, Chinese Club promises a unique and memorable experience for all players.  
 
 ## Idea Proposals
 [Idea Proposal V1.0](https://docs.google.com/document/d/1QlaRtzg3YNoC6_YxIuOjnisoGWNIe0lWZiQ3T1GRyx0/edit?usp=sharing)
