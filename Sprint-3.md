@@ -5,3 +5,5 @@
 [Scrum 4.23.18](https://docs.google.com/document/d/1kTC5zp8IeG0mAlvQiSnq-tw_eBLSaJCE_PfNT_5SgWY/edit?usp=sharing)
 
 [Scrum 4.25.18](https://docs.google.com/document/d/1HBqK7gRVRUAmobtQ6xa49R5JUN7FddgCMaNEXPfRjx8/edit?usp=sharing)
+
+[Scrum 4.30.18](https://docs.google.com/document/d/19jwX_Qo77UldO-jshOVhxpmdTv9K0fZCtTLTeqdKi3k/edit?usp=sharing)
