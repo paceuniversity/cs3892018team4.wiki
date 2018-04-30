@@ -1,3 +1,7 @@
+* Physical Architecture:
+
+<img src = "https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Untitled%20Diagram.JPEG.jpg" width = "75%">
+
 * Activity Diagram:
 
 <img src = "https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Activity%20Diagram.jpg" width = "75%">
