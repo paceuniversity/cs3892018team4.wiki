@@ -69,7 +69,7 @@ Welcome to Chinese Club! Immerse yourself in this engaging graphic novel app whi
 [Requirements feedback by Dr. Scharff](https://github.com/paceuniversity/cs3892018team4/issues/2)
 
 
-## Architecture & Design
+## [Architecture & Design](https://github.com/paceuniversity/cs3892018team4/wiki/Architecture)
 
 
 ## Content
