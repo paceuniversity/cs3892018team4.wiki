@@ -11,7 +11,16 @@
 <img src = "https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Architecture_ClassDiagram.jpg" width = "75%">
 
 
-
 * Use Case Diagram:
 
 <img src = "https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Architecture_UseCaseDiagram.jpg" width = "75%">
+
+* State Diagram:
+
+<img src = " " width = "75%">
+
+* Sequence Diagram:
+<img src = " " width ="75%">
+
+
+Tools used: [Microsoft Visio](https://products.office.com/en-us/visio/flowchart-software), [Draw.io](draw.io)
