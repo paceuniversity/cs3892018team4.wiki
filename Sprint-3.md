@@ -8,6 +8,6 @@
 
 [Scrum 4.30.18](https://docs.google.com/document/d/19jwX_Qo77UldO-jshOVhxpmdTv9K0fZCtTLTeqdKi3k/edit?usp=sharing)
 
-## [Demo & Retrospective](https://docs.google.com/presentation/d/1t1LX0Pcph77IOEw3lLzr20JlA2PN1K5YbDBrcLVnXNE/edit?usp=sharing)
+### [Demo & Retrospective (Presentation)](https://docs.google.com/presentation/d/1t1LX0Pcph77IOEw3lLzr20JlA2PN1K5YbDBrcLVnXNE/edit?usp=sharing)
 
 [Apk v3.0 Download](https://www.dropbox.com/s/vjx55e9uaofidw2/ChineseClub-3.0-release.apk?dl=0)
