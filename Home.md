@@ -46,7 +46,7 @@
 ***
 
 ## App Description
-Welcome to Chinese Club! Immerse yourself in this engaging graphic novel app which lets the you interact with multiple characters and affect the story. You will learn about each character through meaningful, some playful, or very serious conversations, in which you will be presented with various choices that would affect the outcome of these conversations, and the overall plot. Each interaction would feel different than the other; every character is unique with his/her own personality and traits. With a modern selection of soundtracks, as well as carefully-crafted character designs and the implementation of stylized background environments, Chinese Club promises a unique and memorable experience for all players.  
+Welcome to Chinese Club! Immerse yourself in this engaging visual novel which lets the you interact with multiple characters. You will learn about each character through meaningful, some playful, or intimate conversations, in which you will be presented with various choices that would affect the outcome of the novel. Each interaction would feel different than the other; every character is unique with his/her own personality and traits. With a modern selection of soundtracks, as well as carefully-crafted character designs, and the implementation of stylized background environments, Chinese Club promises a unique and memorable experience for all players.  
 
 ## Idea Proposals
 [Idea Proposal V1.0](https://docs.google.com/document/d/1QlaRtzg3YNoC6_YxIuOjnisoGWNIe0lWZiQ3T1GRyx0/edit?usp=sharing)
