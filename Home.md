@@ -110,3 +110,5 @@ Face-to-face meetings
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Adobe_Illustrator_Icon_(CS6).svg.png" width="50"> ](https://www.adobe.com/products/illustrator.html?promoid=PGRQQLFS&mv=other)
 
 [<img align ="left" src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/atom-logo.png" width="50">](https://atom.io/)
+
+[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/googledrive.png" width="50"> ](http://docs.google.com)
