@@ -10,4 +10,4 @@
 
 ### [Demo & Retrospective (Presentation)](https://docs.google.com/presentation/d/1t1LX0Pcph77IOEw3lLzr20JlA2PN1K5YbDBrcLVnXNE/edit?usp=sharing)
 
-[Apk v3.0 Download](https://www.dropbox.com/s/gebzxo5kktn6et8/ChineseClub-3.0-release.apk?dl=0)
+[Apk v3.0 Download](https://www.dropbox.com/s/bag9z2apopot6jh/ChineseClub-3.0-release.apk?dl=0)
