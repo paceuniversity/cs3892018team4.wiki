@@ -113,4 +113,4 @@ Face-to-face meetings
 
 [<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/googledrive.png" width="50"> ](http://docs.google.com)
 
-[<img align ="left" src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/youtubelogo.png" width="50">](https://www.youtube.com)
+[<img src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/youtubelogo.png" width="120">](https://www.youtube.com)
