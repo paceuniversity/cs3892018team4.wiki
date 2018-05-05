@@ -81,12 +81,14 @@ Welcome to Chinese Club! Immerse yourself in this engaging visual novel which le
 ## <a href="https://github.com/paceuniversity/cs3892018team4/wiki/Sprint-3">Sprint 3</a>
 
 
-## Demo & Retrospectives
+## Final Presentation
 
 ## Code
+[Source Code on GitHub](https://github.com/paceuniversity/cs3892018team4/tree/master/CC%20Script)
 
 
 ## Process Description
+[Process Reflection](https://docs.google.com/document/d/1wMBv7VPGA2JJya13xIMyejJvqj3xsjYKomjQX2mvGBQ/edit?usp=sharing)
 
 ## Evaluation
 [Team 4 Project Rubric](https://docs.google.com/spreadsheets/d/1iAq9iMexAyVuz_e50_ZQoTAA8vZ33Cfv3TGeBirfaUM/edit?usp=sharing)
