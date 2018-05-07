@@ -47,16 +47,16 @@
 
 ## App Description
 Welcome to Chinese Club! Immerse yourself in this engaging visual novel game which lets you interact with multiple characters and learn about Chinese culture. You will learn about each character through meaningful, some playful, or intimate conversations, in which you will be presented with various choices that would affect the outcome of the novel. Each interaction would feel different than the other; every character is unique with his/her own personality and traits. The player will learn about Chinese culture through various activities that would occur throughout the game. It is up for the player to choose what topics to learn about. With a modern selection of soundtracks, as well as carefully-crafted character designs, and the implementation of stylized background environments, Chinese Club promises a unique and memorable experience for all players.
-
+***
 ## Idea Proposals
 [Idea Proposal V1.0](https://docs.google.com/document/d/1QlaRtzg3YNoC6_YxIuOjnisoGWNIe0lWZiQ3T1GRyx0/edit?usp=sharing)
 
 [Idea Proposal V2.0](https://docs.google.com/document/d/1qFBZXmXSgHF4GrXabgC-B6-3mZXGi7yzlsUGiEE1QL8/edit?usp=sharing)
-
+***
 ## Calendar
 [CS389 Spring 2018 Calendar](https://calendar.google.com/calendar/embed?src=ascf3f6adh7nn4n9tb4i3fd1dk%40group.calendar.google.com&ctz=America%2FNew_York)
 
-
+***
 ## Requirements
 [Product Backlog](https://docs.google.com/spreadsheets/d/1iLY3-mex8ZaGoW4iOXPrn5BDUemj9EeMoeRAZRwjklU/edit?usp=sharing)
 
@@ -68,31 +68,34 @@ Welcome to Chinese Club! Immerse yourself in this engaging visual novel game whi
 
 [Requirements feedback by Dr. Scharff](https://github.com/paceuniversity/cs3892018team4/issues/2)
 
-
+***
 ## [Architecture & Design](https://github.com/paceuniversity/cs3892018team4/wiki/Architecture)
 
-
+***
 ## Content
-
+[Chinese Culture Research](https://docs.google.com/document/d/10ejh_B9Td2E1sa8MwQImo6kcE_OtTQtQTBp1fkQHFio/edit?usp=sharing)
+***
 ## <a href="https://github.com/paceuniversity/cs3892018team4/wiki/Sprint-1">Sprint 1</a>
 
 ## <a href="https://github.com/paceuniversity/cs3892018team4/wiki/Sprint-2">Sprint 2</a>
 
 ## <a href="https://github.com/paceuniversity/cs3892018team4/wiki/Sprint-3">Sprint 3</a>
 
-
+***
 ## [Final Presentation](https://docs.google.com/presentation/d/1SZs7sltmXcUdLcc6y-E5HYphb4bhbZPLg6tydgy0oGY/edit?usp=sharing)
 
+### [Poster](https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Poster2.pdf)
+***
 ## Code
 [Source Code on GitHub](https://github.com/paceuniversity/cs3892018team4/tree/master/CC%20Script)
 
-
+***
 ## Process Description
 [Process Reflection](https://docs.google.com/document/d/1wMBv7VPGA2JJya13xIMyejJvqj3xsjYKomjQX2mvGBQ/edit?usp=sharing)
 
 ## Evaluation
 [Team 4 Project Rubric](https://docs.google.com/spreadsheets/d/1iAq9iMexAyVuz_e50_ZQoTAA8vZ33Cfv3TGeBirfaUM/edit?usp=sharing)
-
+***
 ## Communications
 [<img align="left" src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/Slack_Icon.png" width="50">](https://cs3892018.slack.com/messages/C9BH0PT2R/)
 
@@ -100,7 +103,7 @@ Welcome to Chinese Club! Immerse yourself in this engaging visual novel game whi
 
 Face-to-face meetings
 
-
+***
 ## Tools
 
 [<img align="left" src="https://github.com/paceuniversity/cs3892018team4/blob/master/Wiki_Media/GitHub_Logo.png" width="55"> ](https://github.com/)
